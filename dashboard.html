@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiagnoAI Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="index.html">DiagnoAI</a>
+        <nav class="nav-actions">
+          <a href="index.html" class="link-btn">Home</a>
+          <a href="start-detection.html" class="link-btn">Start Detection</a>
+          <span class="user-pill" id="userIdentity">Loading user...</span>
+          <button id="signOutBtn" class="link-btn link-btn-button" type="button">Sign Out</button>
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+            <span class="moon" aria-hidden="true">🌙</span>
+            <span class="sun" aria-hidden="true">☀️</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero-card">
+        <p class="eyebrow">Secure Patient Workspace</p>
+        <h1>Pneumonia Report History</h1>
+        <p class="subtitle">
+          This dashboard shows your private Supabase-backed records only. Upload new X-rays and review
+          historical Pneumonia findings with confidence and level.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="start-detection.html">Run New Detection</a>
+          <a class="btn btn-secondary" href="index.html">Back to Landing</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Latest Report</h2>
+          <p id="latestReportMeta">No reports generated yet.</p>
+          <div class="metric-grid">
+            <div>
+              <span>Finding</span>
+              <strong id="latestDisease">Pneumonia</strong>
+            </div>
+            <div>
+              <span>Level</span>
+              <strong id="latestLevel">-</strong>
+            </div>
+            <div>
+              <span>Confidence</span>
+              <strong id="latestConfidence">-</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel panel-wide">
+          <div class="panel-head">
+            <h2>Recent Reports</h2>
+            <a class="btn btn-secondary" href="start-detection.html">Analyze Another X-ray</a>
+          </div>
+          <p class="empty-state" id="emptyReports">No reports yet. Upload an X-ray to create your first report.</p>
+          <ul class="report-list" id="reportList"></ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="supabase-client.js"></script>
+    <script src="dashboard.js"></script>
+  </body>
+</html>

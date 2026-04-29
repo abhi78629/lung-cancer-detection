@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiagnoAI | AI-Based Pulmonary Disease Detection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container nav-wrap">
+          <a class="logo" href="index.html" aria-label="DiagnoAI homepage">DiagnoAI</a>
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="mainNavigation"
+            aria-label="Open menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="main-nav" id="mainNavigation">
+            <ul class="nav-list" role="menubar">
+              <li class="nav-item dropdown" data-dropdown>
+                <button class="nav-link dropdown-toggle" aria-expanded="false">
+                  Platform
+                  <span class="caret"> </span>
+                </button>
+                <ul class="dropdown-menu" role="menu">
+                  <li><a href="#">Overview</a></li>
+                  <li><a href="how-it-works.html">How It Works</a></li>
+                  <li><a href="start-detection.html">Start Detection</a></li>
+                  <li><a href="#ecosystem">Features</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown" data-dropdown>
+                <button class="nav-link dropdown-toggle" aria-expanded="false">
+                  Solutions
+                  <span class="caret"> </span>
+                </button>
+                <ul class="dropdown-menu" role="menu">
+                  <li><a href="#">AI Detection</a></li>
+                  <li><a href="#">Doctor Recommendation</a></li>
+                  <li><a href="#">Nearby Hospitals</a></li>
+                  <li><a href="#">Appointment Booking</a></li>
+                  <li><a href="#">Report Download</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">Research</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+            </ul>
+
+            <div class="nav-actions">
+              <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
+                <span class="icon-moon" aria-hidden="true"> </span>
+                <span class="icon-sun" aria-hidden="true"> </span>
+              </button>
+              <a class="sign-in" href="login.html">Sign In</a>
+              <a class="btn btn-primary" href="signup.html">Get Started</a>
+              <div class="account-menu" id="accountMenu" hidden>
+                <button
+                  class="account-link account-toggle"
+                  id="accountToggle"
+                  type="button"
+                  aria-label="Open account menu"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  <span class="account-avatar" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 12c4.4 0 8 2.3 8 5.1V22H4v-2.9C4 16.3 7.6 14 12 14z"
+                      ></path>
+                    </svg>
+                  </span>
+                </button>
+                <div class="account-dropdown" id="accountDropdown" role="menu">
+                  <div class="account-meta">
+                    <strong id="accountName">DiagnoAI User</strong>
+                    <small id="accountEmail">user@example.com</small>
+                  </div>
+                  <button type="button" class="account-signout" id="signOutBtn">Sign Out</button>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section">
+          <div class="container hero-grid">
+            <div class="hero-copy reveal">
+              <div class="pill badge">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-5.1l-2.6 2.6a1 1 0 0 1-1.4 0L7.3 16H5a2 2 0 0 1-2-2V7zm2 0v7h2.7a1 1 0 0 1 .7.3l2.3 2.3 2.3-2.3a1 1 0 0 1 .7-.3H19V7H5z"
+                  ></path>
+                </svg>
+                FDA CLEARED AI TECHNOLOGY
+              </div>
+
+              <h1>
+                AI-Based
+                <span class="highlight">Pulmonary</span>
+                Disease Detection
+              </h1>
+              <p>
+                Harness the power of neural networks for instant, clinical-grade pneumonia detection and
+                comprehensive lung health monitoring.
+              </p>
+
+              <div class="hero-cta">
+                <a class="btn btn-primary" href="start-detection.html">Start Detection</a>
+                <a class="btn btn-secondary" href="#">Learn More</a>
+              </div>
+
+              <div class="hero-stats">
+                <div>
+                  <strong>98.4%</strong>
+                  <span>Accuracy Rate</span>
+                </div>
+                <div>
+                  <strong>15ms</strong>
+                  <span>Analysis Speed</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="scan-frame float-slow">
+                <img
+                  src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
+                  alt="Medical professional using AI diagnostics"
+                  loading="lazy"
+                />
+                <div class="lungs-overlay" aria-hidden="true">
+                  <svg viewBox="0 0 240 240">
+                    <defs>
+                      <linearGradient id="lungGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#8be3ff"></stop>
+                        <stop offset="100%" stop-color="#3a95ff"></stop>
+                      </linearGradient>
+                    </defs>
+                    <path
+                      d="M120 54v49m0-49c0-12 8-21 19-21m-19 21c0-12-8-21-19-21m19 49c15 4 29 18 31 35 3 21-10 45-30 51V103m-1 0c-15 4-29 18-31 35-3 21 10 45 30 51V103"
+                      fill="none"
+                      stroke="url(#lungGlow)"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M164 114c17 16 21 44 8 63-10 14-28 16-42 6V95c15 4 24 10 34 19zm-88 0c-17 16-21 44-8 63 10 14 28 16 42 6V95c-15 4-24 10-34 19z"
+                      fill="rgba(139,227,255,0.26)"
+                      stroke="#5fc2ff"
+                      stroke-width="3"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="floating-card status-card float-mid">
+                <span class="alert-dot" aria-hidden="true">!</span>
+                <div>
+                  <small>DETECTION STATUS</small>
+                  <strong>Anomalous Finding</strong>
+                </div>
+              </div>
+
+              <div class="floating-card specialists-card float-fast">
+                <div class="avatars" aria-hidden="true">
+                  <img src="https://i.pravatar.cc/40?img=12" alt="" loading="lazy" />
+                  <img src="https://i.pravatar.cc/40?img=31" alt="" loading="lazy" />
+                  <img src="https://i.pravatar.cc/40?img=52" alt="" loading="lazy" />
+                </div>
+                <span>12 Specialists Online</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="ecosystem section" id="ecosystem">
+          <div class="container">
+            <div class="section-head reveal">
+              <div>
+                <h2>A Complete Diagnostic Ecosystem</h2>
+                <p>
+                  Beyond detection, we provide intelligent infrastructure for referral routing, facility matching,
+                  and standardized report delivery.
+                </p>
+              </div>
+              <a href="#" class="section-link">Explore all features</a>
+            </div>
+
+            <div class="feature-grid">
+              <div class="feature-row feature-row-primary">
+                <article class="feature-card reveal">
+                  <div class="card-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M11 2a1 1 0 0 1 2 0v3h3a1 1 0 1 1 0 2h-3v10a1 1 0 1 1-2 0V7H8a1 1 0 1 1 0-2h3V2zM6 13a1 1 0 0 1 1 1v4h10v-4a1 1 0 1 1 2 0v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3>Precision AI Detection</h3>
+                  <p>
+                    Our proprietary deep-learning model analyzes X-rays and CT scans with 98%+ sensitivity,
+                    identifying early-stage pneumonia, COPD, and fibrosis.
+                  </p>
+                  <div class="tags">
+                    <span>Neural Core V2.4</span>
+                    <span>Multi-modal Analysis</span>
+                  </div>
+                </article>
+
+                <article class="feature-card accent reveal">
+                  <div class="card-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M12 2a7 7 0 0 1 7 7c0 5.6-7 13-7 13S5 14.6 5 9a7 7 0 0 1 7-7zm0 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3>Facility Finder</h3>
+                  <p>
+                    Instantly locate accredited pulmonary specialists and nearby hospitals suitable for urgent care.
+                  </p>
+                </article>
+              </div>
+
+              <div class="feature-row feature-row-secondary">
+                <article class="feature-card sidebar-card reveal">
+                  <div class="card-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M12 2a5 5 0 0 1 5 5v2h1a2 2 0 0 1 2 2v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a2 2 0 0 1 2-2h1V7a5 5 0 0 1 5-5zm3 7V7a3 3 0 0 0-6 0v2h6zm-3 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3>Smart Referrals</h3>
+                  <p>
+                    Automated referral documentation bridges the gap between AI findings and specialized treatment.
+                  </p>
+                </article>
+
+                <article class="feature-card dark report-main-card reveal">
+                  <div class="dark-content">
+                    <div>
+                      <h3>Dynamic Report Export</h3>
+                      <p>
+                        Generate high-fidelity diagnostic reports in PDF format, compatible with standard EHR/EMR
+                        medical systems.
+                      </p>
+                      <a href="#" class="btn btn-light">View Sample Report</a>
+                    </div>
+                    <div class="report-preview" aria-hidden="true">
+                      <div class="report-sheet"></div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="workflow section" id="workflow">
+          <div class="container reveal">
+            <span class="section-kicker">WORKFLOW</span>
+            <h2>From Scan to Solution in 3 Steps</h2>
+
+            <div class="step-track">
+              <article class="step-card">
+                <div class="step-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M7 2h7l5 5v14a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1v5h5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    ></path>
+                    <path
+                      d="M9 13h6m-6 3h6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>1. Upload Image</h3>
+                <p>Securely upload DICOM, JPG, or PNG lung scans through our HIPAA-compliant gateway.</p>
+              </article>
+
+              <article class="step-card active">
+                <div class="step-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 2 3 7l9 5 9-5-9-5zm0 9-9-5v11l9 5 9-5V6l-9 5z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>2. AI Processing</h3>
+                <p>Our Diagno-Engine parses each layer of the image to identify cellular anomalies.</p>
+              </article>
+
+              <article class="step-card">
+                <div class="step-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M4 6h16v12H4zM9 2h6v4H9z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    ></path>
+                    <path d="M9 14h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <h3>3. Clinical Action</h3>
+                <p>Receive detailed findings and connect with local specialists for immediate care.</p>
+              </article>
+            </div>
+
+            <div class="trust-grid">
+              <article class="trust-item">
+                <div class="trust-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 2 4 5v6c0 5.2 3.4 9.8 8 11 4.6-1.2 8-5.8 8-11V5l-8-3z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4>HIPAA Compliant</h4>
+                  <p>Enterprise-grade data encryption</p>
+                </div>
+              </article>
+
+              <article class="trust-item">
+                <div class="trust-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M6 3h12a2 2 0 0 1 2 2v12l-4 4H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm8 14v4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    ></path>
+                    <path d="M8 8h8m-8 4h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Clinical Validation</h4>
+                  <p>Peer-reviewed algorithm stack</p>
+                </div>
+              </article>
+
+              <article class="trust-item">
+                <div class="trust-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 4a8 8 0 0 1 8 8c0 4.4-3.6 8-8 8S4 16.4 4 12s3.6-8 8-8zm0 0v8l5 3"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4>High Sensitivity</h4>
+                  <p>99.1% true-positive identification</p>
+                </div>
+              </article>
+
+              <article class="trust-item">
+                <div class="trust-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 2 5 5v7c0 4.5 2.6 8.6 7 10 4.4-1.4 7-5.5 7-10V5l-7-3z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    ></path>
+                    <path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4>AES-256 Security</h4>
+                  <p>Military-grade protocol</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="#">DiagnoAI</a>
+            <p>&copy; 2024 DiagnoAI. The Digital Pulmonary Sanctuary.</p>
+          </div>
+
+          <nav class="footer-links" aria-label="Footer links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">HIPAA Compliance</a>
+            <a href="#">Contact Support</a>
+          </nav>
+
+          <div class="footer-mini-actions" aria-hidden="true">
+            <button type="button" class="mini-circle">&#8592;</button>
+            <button type="button" class="mini-circle">&#8594;</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="supabase-client.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

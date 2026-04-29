@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiagnoAI Signup</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="signup.css" />
+  </head>
+  <body>
+    <div class="ambient-orb orb-left" aria-hidden="true"></div>
+    <div class="ambient-orb orb-right" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a href="index.html" class="brand">DiagnoAI</a>
+
+        <button
+          class="mobile-toggle"
+          id="mobileToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          type="button"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="index.html#ecosystem">Your Health</a></li>
+            <li><a href="how-it-works.html">How it Works</a></li>
+            <li><a href="index.html">About</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+              <span class="theme-icon icon-moon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20 14.5a8.5 8.5 0 1 1-10.5-10 7 7 0 1 0 10.5 10z" fill="currentColor"></path>
+                </svg>
+              </span>
+              <span class="theme-icon icon-sun" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 3a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1zm0 15a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1zm8-7a1 1 0 0 1 0 2h-1a1 1 0 1 1 0-2h1zM6 12a1 1 0 0 1-1 1H4a1 1 0 1 1 0-2h1a1 1 0 0 1 1 1zm9.66-5.66a1 1 0 0 1 1.41 0l.71.71a1 1 0 1 1-1.41 1.42l-.71-.71a1 1 0 0 1 0-1.42zM7.22 14.78a1 1 0 0 1 1.41 0l.71.71a1 1 0 1 1-1.41 1.41l-.71-.7a1 1 0 0 1 0-1.42zM17.78 14.78a1 1 0 0 1 0 1.42l-.71.7a1 1 0 1 1-1.41-1.41l.71-.71a1 1 0 0 1 1.41 0zM9.34 6.34a1 1 0 0 1 0 1.42l-.71.71A1 1 0 1 1 7.22 7.05l.71-.71a1 1 0 0 1 1.41 0zM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </span>
+            </button>
+            <a href="login.html" class="primary-nav-btn">Get Started</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="signup-stage">
+        <div class="container">
+          <div class="signup-card page-fade">
+            <aside class="info-panel">
+              <span class="info-pill">New Era of Care</span>
+              <h1>Breathe Easy Again.</h1>
+              <p>
+                Track your lung health with AI-powered monitoring, actionable guidance, and clear insights that
+                support your wellness journey.
+              </p>
+
+              <ul class="feature-list" aria-label="Platform highlights">
+                <li>
+                  <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M12 2 5 5v6c0 4.7 3.1 8.9 7 10 3.9-1.1 7-5.3 7-10V5l-7-3zm0 3 4 1.6V11c0 3.3-2 6.3-4 7.5-2-1.2-4-4.2-4-7.5V6.6L12 5z"
+                        fill="currentColor"
+                      ></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3>Peace of Mind</h3>
+                    <p>Continuous monitoring with clear alerts and confidence.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4 17h3l4-5 3 2 4-6 2 1v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7h2v10z"
+                        fill="currentColor"
+                      ></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3>Track Your Progress</h3>
+                    <p>Charts and insights to understand long-term respiratory trends.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M12 2a5 5 0 0 1 5 5v2h1a2 2 0 0 1 2 2v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a2 2 0 0 1 2-2h1V7a5 5 0 0 1 5-5zm3 7V7a3 3 0 1 0-6 0v2h6z"
+                        fill="currentColor"
+                      ></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3>Your Privacy First</h3>
+                    <p>Encrypted data protection aligned with healthcare standards.</p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="wave-illustration" aria-hidden="true">
+                <svg viewBox="0 0 500 170" preserveAspectRatio="none">
+                  <path d="M0 122 C76 86, 146 154, 220 118 C286 86, 356 136, 500 74 L500 170 L0 170 Z"></path>
+                  <path d="M0 120 C74 80, 148 136, 216 104 C288 70, 352 118, 500 58" fill="none"></path>
+                </svg>
+              </div>
+            </aside>
+
+            <section class="form-panel">
+              <h2>Start your health journey</h2>
+              <p class="subtitle">Create your account to access personalized insights.</p>
+
+              <form id="signupForm" novalidate>
+                <div class="field">
+                  <label for="fullName">Full Name</label>
+                  <div class="input-shell">
+                    <span class="input-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path
+                          d="M12 3a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 11c4.2 0 8 2.1 8 4.7V21H4v-2.3C4 16.1 7.8 14 12 14z"
+                          fill="currentColor"
+                        ></path>
+                      </svg>
+                    </span>
+                    <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required />
+                  </div>
+                  <p class="error-text" id="fullNameError" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                  <label for="email">Email Address</label>
+                  <div class="input-shell">
+                    <span class="input-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path
+                          d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7zm2 .5v.2l7 4.5 7-4.5v-.2H5zm14 2.6-6.46 4.15a1 1 0 0 1-1.08 0L5 10.1V17h14v-6.9z"
+                          fill="currentColor"
+                        ></path>
+                      </svg>
+                    </span>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                  </div>
+                  <p class="error-text" id="emailError" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                  <label for="password">Create Password</label>
+                  <div class="input-shell">
+                    <span class="input-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path
+                          d="M12 2a5 5 0 0 1 5 5v2h1a2 2 0 0 1 2 2v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-8a2 2 0 0 1 2-2h1V7a5 5 0 0 1 5-5zm3 7V7a3 3 0 1 0-6 0v2h6zm-3 4a2 2 0 0 0-1 3.73V18a1 1 0 0 0 2 0v-1.27A2 2 0 0 0 12 13z"
+                          fill="currentColor"
+                        ></path>
+                      </svg>
+                    </span>
+                    <input
+                      id="password"
+                      name="password"
+                      type="password"
+                      autocomplete="new-password"
+                      placeholder="At least 8 characters"
+                      required
+                    />
+                  </div>
+                  <p class="error-text" id="passwordError" aria-live="polite"></p>
+                </div>
+
+                <div class="terms-row">
+                  <input id="terms" name="terms" type="checkbox" />
+                  <label for="terms">
+                    By joining, you agree to
+                    <a href="#">Privacy Policy</a>
+                    and
+                    <a href="#">Terms of Service</a>
+                  </label>
+                </div>
+                <p class="error-text terms-error" id="termsError" aria-live="polite"></p>
+
+                <button type="submit" class="submit-btn">Create My Account</button>
+
+                <p class="oauth-divider"><span>or</span></p>
+
+                <button type="button" class="oauth-btn" id="googleSignupBtn">
+                  <span class="oauth-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M21 12.2c0-.8-.06-1.38-.2-1.98H12v3.74h5.17a4.5 4.5 0 0 1-1.92 2.95v2.47h3.1c1.83-1.69 2.65-4.17 2.65-7.18z"
+                        fill="#4285F4"
+                      ></path>
+                      <path
+                        d="M12 21c2.53 0 4.66-.84 6.2-2.27l-3.1-2.47c-.86.58-1.95.93-3.1.93-2.38 0-4.4-1.6-5.12-3.76H3.68v2.55A9.36 9.36 0 0 0 12 21z"
+                        fill="#34A853"
+                      ></path>
+                      <path
+                        d="M6.88 13.43a5.62 5.62 0 0 1 0-3.57V7.3H3.68a9.35 9.35 0 0 0 0 8.68l3.2-2.55z"
+                        fill="#FBBC05"
+                      ></path>
+                      <path
+                        d="M12 6.8c1.38 0 2.62.48 3.6 1.42l2.7-2.7C16.66 3.98 14.53 3 12 3a9.36 9.36 0 0 0-8.32 4.3l3.2 2.55C7.6 7.68 9.62 6.8 12 6.8z"
+                        fill="#EA4335"
+                      ></path>
+                    </svg>
+                  </span>
+                  Continue with Google
+                </button>
+
+                <p class="signin-row">
+                  Already have an account?
+                  <a href="login.html">Sign in</a>
+                </p>
+
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div class="footer-branding">
+          <h2>DiagnoAI</h2>
+          <p>&copy; 2024 DiagnoAI. Your personal health partner.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Health Guidelines</a>
+          <a href="#">Help Center</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="supabase-client.js"></script>
+    <script src="signup.js"></script>
+  </body>
+</html>

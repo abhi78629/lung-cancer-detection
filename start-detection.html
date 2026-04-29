@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiagnoAI | Start Detection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="start-detection.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="index.html" aria-label="DiagnoAI homepage">DiagnoAI</a>
+
+          <nav class="main-nav" aria-label="Primary navigation">
+            <a class="active" href="start-detection.html">Detection</a>
+            <a href="#">Patient Records</a>
+            <a href="#">Clinical Insights</a>
+            <a href="#">Resources</a>
+          </nav>
+
+          <div class="header-tools">
+            <button id="themeToggle" class="tool-btn" type="button" aria-label="Switch to dark mode">
+              <span aria-hidden="true">◐</span>
+            </button>
+            <button class="tool-btn" type="button" aria-label="Open notifications">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 3a5 5 0 0 0-5 5v2.3c0 .7-.3 1.4-.8 1.9L4.7 14a1 1 0 0 0 .8 1.7h13a1 1 0 0 0 .8-1.7l-1.5-1.8a3 3 0 0 1-.8-1.9V8a5 5 0 0 0-5-5zM9.8 17a2.2 2.2 0 0 0 4.4 0"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+            <a class="avatar" href="start-detection.html" aria-label="Stay on detection page">
+              <img src="https://i.pravatar.cc/64?img=32" alt="Clinician profile" loading="lazy" />
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main class="container page-main">
+        <section class="intro">
+          <span class="kicker">DIAGNOSTIC PORTAL</span>
+          <h1>
+            Chest Analysis &
+            <span>Clinical Detection</span>
+          </h1>
+          <p>
+            Upload chest radiographic images for real-time AI-assisted pathology detection and pulmonary risk
+            assessment.
+          </p>
+        </section>
+
+        <section class="workspace-grid">
+          <article class="upload-panel">
+            <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload chest x-ray files">
+              <div class="upload-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 17V8m0 0 3 3m-3-3-3 3M5 15v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+
+              <h2>Upload Chest X-ray</h2>
+              <p id="uploadHint">Drag and drop your DICOM or high-res JPG files here for instant processing.</p>
+
+              <input id="scanFile" type="file" accept=".dcm,.dicom,.jpg,.jpeg,.png,.jfif" hidden />
+
+              <div class="drop-actions">
+                <button id="browseBtn" class="btn btn-secondary" type="button">Browse Files</button>
+                <button id="analyzeBtn" class="btn btn-primary" type="button" disabled>Analyze Image</button>
+              </div>
+            </div>
+
+            <div class="indicators">
+              <p>SUPPORTED INDICATORS</p>
+              <div class="pill-list">
+                <span>Pneumonia</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="result-panel" aria-live="polite">
+            <header class="result-header">
+              <span>ANALYSIS RESULT</span>
+              <strong id="riskBadge" data-level="pending">No Result</strong>
+            </header>
+
+            <h2 id="resultTitle">No Analysis Yet</h2>
+
+            <div class="confidence">
+              <strong><span id="scoreValue">0.0</span>%</strong>
+              <span>AI Confidence Score</span>
+            </div>
+
+            <ul class="finding-list" aria-label="Clinical findings">
+              <li>
+                <small>Finding</small>
+                <p id="diseaseValue">-</p>
+              </li>
+              <li>
+                <small>Level</small>
+                <p id="levelValue">-</p>
+              </li>
+            </ul>
+
+            <section class="next-steps">
+              <h3>Recommended Next Steps</h3>
+              <article>
+                <div class="step-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 5v14m7-7H5M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Consult Pulmonary Specialist</strong>
+                  <p>Review findings with a board-certified radiologist.</p>
+                </div>
+              </article>
+            </section>
+
+            <div class="panel-links">
+              <a href="#">Nearby Specialists</a>
+              <a href="#">Download Detailed Report</a>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div class="footer-branding">
+            <a class="brand" href="index.html">DiagnoAI Medical</a>
+            <p>© 2024 DiagnoAI Medical. Precision Diagnostics for Pulmonary Care.</p>
+          </div>
+
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">HIPAA Compliance</a>
+            <a href="#">Contact Support</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="supabase-client.js"></script>
+    <script src="start-detection.js"></script>
+  </body>
+</html>
