@@ -19,7 +19,7 @@ const REPORTS_TABLE = "reports";
 const XRAY_BUCKET = "xray-images";
 const DEFAULT_RESULT = Object.freeze({
   disease: "Pneumonia",
-  confidence: 98.4,
+  confidence: 95.98,
   level: "High",
 });
 
